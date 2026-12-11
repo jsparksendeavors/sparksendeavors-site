@@ -1,0 +1,9 @@
+/* Good Company pages: small additions on top of /biggymguy/styles.css */
+.gc-review { margin-top: 18px; max-width: 60ch; padding: 12px 16px; border-left: 4px solid var(--red); background: rgba(255,255,255,.06); color: var(--soft); font-size: 15px; line-height: 1.55; }
+.doc details { border-top: 1px solid rgba(0,0,0,.14); padding: 14px 0; }
+.doc details:last-of-type { border-bottom: 1px solid rgba(0,0,0,.14); }
+.doc summary { cursor: pointer; font-weight: 700; color: var(--black); font-size: 17px; line-height: 1.4; }
+.doc details p { margin-top: .8em; }
+.doc .points, .doc .price { margin-top: 2em; }
+.doc .amount { font-family: var(--display); font-weight: 800; font-size: clamp(28px, 3vw, 36px); text-transform: uppercase; color: var(--black); }
+.doc .amount span { display: block; font-family: inherit; font-size: 16px; text-transform: none; font-weight: 400; color: var(--body-light); }
