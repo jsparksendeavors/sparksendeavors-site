@@ -152,6 +152,10 @@
     .order-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
     .order h3 { font-size: clamp(44px, 5vw, 64px); line-height: .9; }
     .order .avail { color: #aaaaaa; line-height: 1.7; }
+    .format-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: min(100%, 365px); }
+    .format-grid .btn { width: 100%; min-width: 0; padding-inline: 15px; gap: 8px; }
+    .format-note { grid-column: 1 / -1; color: #ddd; font-size: 14px; line-height: 1.4; margin: 1px 0 0; }
+    @media (max-width: 385px) { .format-grid .btn { padding-inline: 10px; font-size: 10px; } }
     .order .news { color: var(--muted); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
     .order .news:hover { color: var(--white); }
     @media (max-width: 760px) { .order-card { grid-template-columns: 1fr; } }
@@ -216,8 +220,14 @@
         </a>
         <div class="order-copy">
           <h3 class="display" id="order-title">Get your copy now.</h3>
-          <p class="avail">Available now in paperback and on Kindle.</p>
-          <a class="btn btn-white label" href="https://www.amazon.com/dp/B0HNTPWGVC" target="_blank" rel="noopener noreferrer">Buy on Amazon <span class="arrow" aria-hidden="true">→</span></a>
+          <p class="avail">Choose your format.</p>
+          <div class="format-grid">
+            <a class="btn btn-white label" href="https://www.amazon.com/They-Were-Never-Room-Sparks/dp/B0HNTPWGVC/ref=tmm_pap_swatch_0" target="_blank" rel="noopener noreferrer">Paperback <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-white label" href="https://www.amazon.com/They-Were-Never-Room-Sparks/dp/B0HVKXFHDR/ref=tmm_hrd_swatch_0" target="_blank" rel="noopener noreferrer">Hardcover <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-white label" href="https://www.amazon.com/They-Were-Never-Room-Sparks-ebook/dp/B0HPGX5DBP/ref=tmm_kin_swatch_0" target="_blank" rel="noopener noreferrer">Kindle <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-white label" href="https://www.amazon.com/Audible-They-Were-Never-Room/dp/B0HPW2JPGB/ref=tmm_aud_swatch_0" target="_blank" rel="noopener noreferrer" aria-describedby="audiobook-narrator">Audible <span class="arrow" aria-hidden="true">→</span></a>
+            <p class="format-note" id="audiobook-narrator">Audiobook narrated by Josh Sparks</p>
+          </div>
           <a class="news" href="./#book-signup">Book news &amp; future releases →</a>
         </div>
       </div>
